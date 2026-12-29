@@ -1,10 +1,10 @@
 module github.com/hallgren/eventsourcing/eventstore/bbolt
 
-go 1.25.0
+go 1.26.0
 
 require (
 	github.com/hallgren/eventsourcing/core v0.5.2
-	go.etcd.io/bbolt v1.5.0
+	go.etcd.io/bbolt v1.5.1
 )
 
 require golang.org/x/sys v0.45.0 // indirect
